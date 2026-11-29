@@ -50,6 +50,10 @@ The image downloads the signed Linux release of a pinned version, verifies it
 against the published SHA256 before unpacking, and runs it as an unprivileged
 user. No source is bundled and nothing is rebuilt from source.
 
+Hugin itself is proprietary software, licensed under
+[hugin.nu/terms](https://hugin.nu/terms). This repo contains only the packaging;
+the Dockerfile here is offered under the same terms as the software it installs.
+
 The binary links against WebKitGTK and GTK3 because it also carries the desktop
 UI, so those libraries are installed even though this container only serves
 stdio. That is why the image is a few hundred MB.
